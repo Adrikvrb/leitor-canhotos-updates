@@ -1,6 +1,6 @@
 {
-    "version":  "0.2.2",
-    "notes":  "Atualização automática pela pasta compartilhada do OneDrive.",
-    "package_name":  "Atualizacao-0.2.2.zip",
-    "sha256":  "81EDE3A7785A2006A412FADC20223FE829216CF91503D04236BED424CCA7EF39"
+  "version": "0.2.3",
+  "notes": "Corrige canhotos com layouts diferentes na mesma página e números de nota pontuados.",
+  "package_name": "Atualizacao-0.2.3.zip",
+  "sha256": "1D339E2404FDE86F47250B3AA35A4B00DB52C08A8179BBFDD1584AB9EABA7DDC"
 }
