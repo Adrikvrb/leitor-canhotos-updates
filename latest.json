@@ -1,6 +1,6 @@
 {
-    "version":  "0.2.4",
-    "notes":  "Corrige a importação da planilha, informa linhas sem vínculo e mostra a versão na janela.",
-    "package_name":  "Atualizacao-0.2.4.zip",
-    "sha256":  "C6F474308A80DE5469EFD79803F95E0674D9C45A686F7D2B6F8C88E56E8ACAE0"
+    "version":  "0.2.5",
+    "notes":  "Base incremental de algarismos com validação de precisão antes de sugerir datas inéditas.",
+    "package_name":  "Atualizacao-0.2.5.zip",
+    "sha256":  "97956B0F9AA75AF72D741517087470CA04364A9436CF6C5B7436A36326969AE0"
 }
