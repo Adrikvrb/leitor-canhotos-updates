@@ -1,6 +1,6 @@
 {
-  "version": "0.2.4",
-  "notes": "Corrige a importação da planilha e mostra linhas sem vínculo e limites do aprendizado visual.",
-  "package_name": "Atualizacao-0.2.4.zip",
-  "sha256": "FCFFE8A05FB262BFD4487EC70DFECEE3467B0FD5B303B21A4204F11A947DB1C9"
+  "version": "0.2.3",
+  "notes": "Corrige canhotos com layouts diferentes na mesma página e números de nota pontuados.",
+  "package_name": "Atualizacao-0.2.3.zip",
+  "sha256": "1D339E2404FDE86F47250B3AA35A4B00DB52C08A8179BBFDD1584AB9EABA7DDC"
 }
