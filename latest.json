@@ -1,6 +1,6 @@
 {
-  "version": "0.2.3",
-  "notes": "Corrige canhotos com layouts diferentes na mesma página e números de nota pontuados.",
-  "package_name": "Atualizacao-0.2.3.zip",
-  "sha256": "1D339E2404FDE86F47250B3AA35A4B00DB52C08A8179BBFDD1584AB9EABA7DDC"
+    "version":  "0.2.4",
+    "notes":  "Corrige a importação da planilha, informa linhas sem vínculo e mostra a versão na janela.",
+    "package_name":  "Atualizacao-0.2.4.zip",
+    "sha256":  "C6F474308A80DE5469EFD79803F95E0674D9C45A686F7D2B6F8C88E56E8ACAE0"
 }
