@@ -1,6 +1,6 @@
 {
-    "version":  "0.2.5",
-    "notes":  "Base incremental de algarismos com validação de precisão antes de sugerir datas inéditas.",
-    "package_name":  "Atualizacao-0.2.5.zip",
-    "sha256":  "97956B0F9AA75AF72D741517087470CA04364A9436CF6C5B7436A36326969AE0"
+    "version":  "0.2.6",
+    "notes":  "Reconhece canhotos com número e série impressos de lado e marca datas sugeridas para conferência.",
+    "package_name":  "Atualizacao-0.2.6.zip",
+    "sha256":  "35D4069A4406C42A3DDA6E536A246C67B984B548BA6DA617DA255047ACCC2E5D"
 }
