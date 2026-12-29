@@ -1,6 +1,6 @@
 {
-  "version": "0.2.9",
-  "notes": "Atualização automática pela pasta compartilhada do OneDrive.",
-  "package_name": "Atualizacao-0.2.9.zip",
-  "sha256": "020AAFED562F061F90D0DEB18F7DC6216151720FBD6FC4837FF4C4771D83B1C3"
+    "version":  "0.2.10",
+    "notes":  "Novo ícone de canhoto e atalho criado automaticamente na Área de Trabalho.",
+    "package_name":  "Atualizacao-0.2.10.zip",
+    "sha256":  "BD896D9AE238B75B33F4374C14917E4CCC5025CB2F275C876B2B768AF4DEDB21"
 }
