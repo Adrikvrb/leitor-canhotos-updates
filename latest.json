@@ -1,6 +1,6 @@
 {
-    "version":  "0.2.6",
-    "notes":  "Reconhece canhotos com número e série impressos de lado e marca datas sugeridas para conferência.",
-    "package_name":  "Atualizacao-0.2.6.zip",
-    "sha256":  "35D4069A4406C42A3DDA6E536A246C67B984B548BA6DA617DA255047ACCC2E5D"
+  "version": "0.2.7",
+  "notes": "Amplia a leitura de número e série em canhotos de outros tamanhos e seleciona recortes de data fora da caixa tradicional.",
+  "package_name": "Atualizacao-0.2.7.zip",
+  "sha256": "7287799906072760B86B17B6D0C94D8B646586356B46A42C31C1A539EAF93424"
 }
